@@ -2,6 +2,14 @@
 
 Este projeto permite que qualquer pessoa faça perguntas em português sobre um banco de dados e receba a resposta na hora, sem precisar saber SQL.
 
+## 🔑 Configuração da API (Importante!)
+Para rodar este projeto, é necessário ter uma chave de API do Google Gemini.
+1. Gere sua chave gratuita no [Google AI Studio](https://aistudio.google.com/app/apikey).
+2. Crie um arquivo chamado `.env` na raiz do projeto.
+3. Adicione a sua chave dentro dele no formato: `GEMINI_API_KEY=sua_chave_aqui`
+
+*Nota: O arquivo `.env` foi omitido deste repositório por questões de segurança, garantindo que chaves privadas nunca sejam expostas.*
+
 ## 💡 O Problema e a Solução
 Muitas empresas têm dados valiosos trancados em bancos de dados, mas apenas pessoas técnicas sabem consultá-los. Este projeto resolve isso: ele usa Inteligência Artificial para traduzir perguntas do dia a dia em consultas SQL e retorna os dados em uma interface simples e amigável.
 
